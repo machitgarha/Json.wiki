@@ -53,8 +53,27 @@ Browsers:
 
 Furthurmore, you check which an index exists or not:
 
-```
+```php
 $json->isSet("apps.ides"); // false
 ```
 
-That's it!
+Now, the time to get our processed data. It's possible to get is as a JSON string, an array or an object:
+
+```php
+// As a JSON string
+$json->getDataAsJson();
+
+// As an array
+$json->getDataAsArray();
+
+// As an object
+$json->getDataAsObject();
+```
+
+Also, it's possible to get it as JSON in a pretty style:
+
+```php
+$json->getDataAsJson(JSON_PRETTY_PRINT);
+```
+
+That's it.
