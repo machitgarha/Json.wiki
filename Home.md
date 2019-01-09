@@ -6,3 +6,4 @@ You can navigate the documentation from the sidebar on the right side.
    - [[Introduction]]
    - [[Installing]]
    - [[A Quick Tutorial]]
+2. [[Glossary]]
