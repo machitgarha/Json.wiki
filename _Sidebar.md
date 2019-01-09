@@ -2,3 +2,4 @@
    - [[Introduction]]
    - [[Installing]]
    - [[A Quick Tutorial]]
+2. [[Glossary]]
