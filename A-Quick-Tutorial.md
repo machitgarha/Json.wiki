@@ -1,5 +1,3 @@
-## A quick tutorial
-
 Let's jump in. You can create your first instance by:
 
 ```php
