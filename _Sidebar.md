@@ -1,4 +1,4 @@
-1. Getting Started
-   - [Introduction](./Introduction)
-   - [Installing](./Installing)
-   - [A Quick Tutorial](./A-Quick-Tutorial)
+1. [[Getting Started]]
+   - [[Introduction]]
+   - [[Installing]]
+   - [[A Quick Tutorial]]
