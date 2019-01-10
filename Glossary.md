@@ -9,7 +9,7 @@ A string that contains valid JSON data, see [here](http://json-schema.org/).
 A countable type is an array or an object, including indexed and associative arrays, [anonymous classes](http://php.net/manual/en/language.oop5.anonymous.php) and objects implementing [Countable](http://php.net/countable) or not.
 
 ### Element
-Every value of a countable type is an element.
+Every value exists in the data that is not null.
 
 ### Key
 A key is the index (simple definition of the index, not what is defined below) of an element. It could not be nested, and it must not contain dots.
