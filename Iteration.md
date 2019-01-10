@@ -25,11 +25,14 @@ Available commands:
 
 ### Counting a countable element
 
-You may want to check whether an element is iterable or not. Also, you may want to know how many elements exist in a countable (i.e. iterable) element. Consider the example above, we want to improve it:
+You may want to check whether an element is [[countable|Glossary#countable]] (i.e. iterable) or not. Also, you may want to know how many elements exist in a countable element. Consider the example above, we want to improve it:
 
 ```php
+// Check if the index is countable
 if ($json->isCountable("commands")) {
+    // Get the number of elements in the index
     $commandsCount = $json->count("commands");
+
     echo "There are $commandsCount commands available:", PHP_EOL;
     foreach ($json->iterate("commands") as $i => $commandName)
         echo "    ", $i + 1, ". ", $commandName, PHP_EOL;
