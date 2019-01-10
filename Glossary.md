@@ -6,7 +6,7 @@ __Note__: These keywords may not be complete, nor there may be some misusing cas
 A string that contains valid JSON data, see [here](http://json-schema.org/).
 
 ### Countable
-A countable type is an array or an object, including indexed and associative arrays, [anonymous classes](http://php.net/manual/en/language.oop5.anonymous.php) and objects implements [Countable](http://php.net/countable) or not.
+A countable type is an array or an object, including indexed and associative arrays, [anonymous classes](http://php.net/manual/en/language.oop5.anonymous.php) and objects implementing [Countable](http://php.net/countable) or not.
 
 ### Element
 Every value of a countable type is an element.
