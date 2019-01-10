@@ -38,6 +38,21 @@ $json->isset("status.current"); // false
 isset($json["status"]); // Running
 ```
 
+### Unsetting an element
+
+You can unset an element by setting it null:
+
+```php
+$json = new JSON('{"status": "Running"}');
+
+$json->set("status", null);
+
+// As of JSON 0.3.0
+unset($json["status"]);
+
+$json->isset("status"); // false
+```
+
 ### How indexing works
 
 When you use methods that is pointed out above, like `JSON::set()`, you must pass an index. [[An index|Glossary#index]] is a set of nested [[keys|Glossary#key]] joined by dots. This is how indexing works:
