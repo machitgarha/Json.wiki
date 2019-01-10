@@ -110,3 +110,14 @@ $json->get("versions.stable.2"); // null
 $json->isSet("versions.stable.0"); // true
 $json->isSet("versions.stable.3"); // false
 ```
+
+### Notes and tips
+
+- You can use fluent interface when using `JSON::set()`, for example:
+
+    ```php
+    $json
+        ->set("user.name", "alan_johan")
+        ->set("user.id", "1841")
+        ->set("user.type", "normal");
+    ```
