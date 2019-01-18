@@ -6,6 +6,6 @@
    - [[Creating Instances]]
    - [[Getting Your Data]]
    - [[Setting and Getting Elements]]
-   - [[Iterating and Counting Coutable Elements]]
+   - [[Iterating and Counting Countable Elements]]
    - [[Replacing Data with a New One]]
 1. [[Glossary]]
