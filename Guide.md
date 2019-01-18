@@ -12,5 +12,5 @@ $json = new JSON();
 1. [[Creating Instances]]
 1. [[Getting Your Data]]
 1. [[Setting and Getting Elements]]
-1. [[Iterating and Counting Coutable Elements]]
+1. [[Iterating and Counting Countable Elements]]
 1. [[Replacing Data with a New One]]
