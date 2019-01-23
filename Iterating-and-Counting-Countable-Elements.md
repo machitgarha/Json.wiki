@@ -23,7 +23,7 @@ Available commands:
     4. status
 ```
 
-### Counting a countable element
+### Counting a countable element ![(0.3.0)](https://img.shields.io/badge/Since-0.3.0-brightgreen.svg)
 
 You may want to check whether an element is [[countable|Glossary#countable]] (i.e. iterable) or not. Also, you may want to know how many elements exist in a countable element. Consider the example above, we want to improve it:
 
