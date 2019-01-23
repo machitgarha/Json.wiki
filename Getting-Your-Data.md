@@ -52,8 +52,7 @@ $json->getDataAsObject(false);
 
 You can get the data as-is, and don't do any conversions, except you did it manually.
 
-__Note__: The data will __not__ be returned as JSON using this method but it will be returned as a countable. For example, if you pass your data as JSON, the following method will return it as the decoded JSON, not the JSON itself.
-__Fixed__ in `0.3.1`.
+![(Fixed in 0.3.1)](https://img.shields.io/badge/Fixed-0.3.1-brightgreen.svg) __Note__: The data will __not__ be returned as JSON using this method but it will be returned as a countable. For example, if you pass your data as JSON, the following method will return it as the decoded JSON, not the JSON itself.
 
 ```php
 $json->getData(JSON::TYPE_DEFAULT);
