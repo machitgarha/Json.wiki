@@ -12,7 +12,7 @@ A countable type is an array or an object, including indexed and associative arr
 Every value exists in the data that is not null.
 
 ### Key
-A key is the index (simple definition of the index, not what is defined below) of an element. It could not be nested, and it must not contain dots.
+A key is the index (simple definition of the index, not what is defined below) of an element. It could not be nested, but it may contain dots.
 
 ### Index
 An index is a set of nested keys (zero or more), separated by dots (i.e. like JavaScript). A list of valid indexes can be:
