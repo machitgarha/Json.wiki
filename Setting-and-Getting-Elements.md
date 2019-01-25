@@ -111,6 +111,20 @@ $json->isSet("versions.stable.0"); // true
 $json->isSet("versions.stable.3"); // false
 ```
 
+### Escaped dots ![(As 0.3.2)](https://img.shields.io/badge/Since-0.3.2-brightgreen.svg)
+
+Escaped dots help you to access keys including one or more dots. For instance, if you have a key named `data.json` and want to access it, you need to use a backslash before it to escape it, i.e. `data\.json`. See it in an example:
+
+```php
+$json = new JSON([
+    "fileInfo" => [
+        "data.json" => "Complex"
+    ]
+]);
+
+$json->get("fileInfo.data\.json"); // Complex
+```
+
 ### Notes and tips
 
 - You can use fluent interface when using `JSON::set()`, for example:
