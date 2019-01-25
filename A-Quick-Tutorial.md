@@ -74,4 +74,4 @@ Also, it's possible to get it as JSON in a pretty style:
 $json->getDataAsJson(JSON_PRETTY_PRINT);
 ```
 
-That's it.
+That's it. If you want to learn `JSON` class completely, and know all of its features, see the [[Guide]].
