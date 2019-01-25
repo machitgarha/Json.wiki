@@ -2,7 +2,7 @@ The following pages will help you to use the `JSON` class and manage your data. 
 
 ```php
 // Requiring the JSON class file
-require __DIR__ . "/vendor/autoload.php";
+// require __DIR__ . "/vendor/autoload.php";
 
 use MAChitgarha\Component\JSON;
 
