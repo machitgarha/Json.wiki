@@ -6,7 +6,7 @@ If you want to replace your current data with a new one, you can use `JSON::exch
 $newJson = clone $json;
 
 // Replace data with a new empty array
-$json->exchange(]);
+$json->exchange([]);
 ```
 
 You can also use fluent interface, also:
