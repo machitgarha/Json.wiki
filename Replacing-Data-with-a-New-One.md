@@ -3,7 +3,7 @@
 If you want to replace your current data with a new one, you can use `JSON::exchange()`. You should make a copy before exchanging data. For example:
 
 ```php
-$newJson = clone $json;
+$oldJson = clone $json;
 
 // Replace data with a new empty array
 $json->exchange([]);
