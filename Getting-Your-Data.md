@@ -14,6 +14,12 @@ $json->getDataAsJson(JSON_PRETTY_PRINT);
 
 In the latest example, we just used an option to print it in pretty style, that it is more human-readable. You should check the JSON constants [here](http://php.net/json.constant).
 
+__Tip__: To print your data as JSON, there's no need to use previous methods. You can get help from echo directly:
+
+```php
+echo $json;
+```
+
 ### Getting data as array
 
 There are two methods to get your data as an array:
