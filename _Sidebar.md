@@ -8,4 +8,5 @@
    - [[Setting and Getting Elements]]
    - [[Iterating and Counting Countable Elements]]
    - [[Replacing Data with a New One]]
+   - [[Pushing and Popping]]
 1. [[Glossary]]
