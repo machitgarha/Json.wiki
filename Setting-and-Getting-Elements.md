@@ -50,6 +50,9 @@ $json->set("status", null);
 // As of JSON 0.3.0
 unset($json["status"]);
 
+// As of JSON 0.3.4
+$json->unset("status");
+
 $json->isset("status"); // false
 ```
 
