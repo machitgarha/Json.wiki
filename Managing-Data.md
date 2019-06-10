@@ -19,7 +19,7 @@ $json
 
 __Note:__ Prior to 0.3.4, this method has some inconsistencies. Use 0.3.4 or above, instead.
 
-### Converting data to object
+### Converting data to object ![(As 0.3.4)](https://img.shields.io/badge/Since-0.3.4-brightgreen.svg)
 
 This method may have less use cases; however, you can convert your data to object completely. That said, all indexed arrays inside data will be converted to objects.
 
