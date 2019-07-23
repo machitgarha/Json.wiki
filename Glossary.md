@@ -1,21 +1,16 @@
-This is a list of some keywords that are used in any descriptions, either in PHPDoc comments or in the current wiki, or in releases descriptions.
-
-__Note__: These keywords may not be complete, nor there may be some misusing cases. So, if you found some, please let me know.
+This is a list of some keywords that are used in any descriptions, including code comments, current wiki or the description of each release.
 
 ### JSON string
-A string that contains valid JSON data, see [here](http://json-schema.org/).
+A string that contains valid JSON data. The JSON string may contain countable or uncountable values.
 
 ### Countable
-A countable type is an array or an object, including indexed and associative arrays, [anonymous classes](http://php.net/manual/en/language.oop5.anonymous.php) and objects implementing [Countable](http://php.net/countable) or not.
-
-### Element
-Every value exists in the data that is not null.
+A Countable either is an array or an object. It may also be placed inside a JSON string.
 
 ### Key
-A key is the index (simple definition of the index, not what is defined below) of an element. It could not be nested, but it may contain dots.
+A key is either a string or an integer than points to an element in a Countable.
 
 ### Index
-An index is a set of nested keys (zero or more), separated by dots (i.e. like JavaScript). A list of valid indexes can be:
+A set of nested keys (zero or more), separated by dots (i.e. just like JavaScript). A list of valid indexes would be:
 
 ```
 ""
